@@ -1,0 +1,1 @@
+![WireFrame of Home page](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/blob/master/LabAssignment2/Documentation/HomePage.png)
