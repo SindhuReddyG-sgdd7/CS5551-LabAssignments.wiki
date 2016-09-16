@@ -12,3 +12,7 @@ Facebook Login screen shot :
 
 Facebook Login ID screen shot : 
 
+2.
+
+![](https://drive.google.com/file/d/0B2waxKuPZVn6eTlOLXE2VkVjZEk/view?usp=sharing)
+
