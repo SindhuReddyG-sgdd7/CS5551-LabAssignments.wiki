@@ -1,11 +1,17 @@
 <h1> LAB ASSIGNMENT 2 </h1>
 
-<h2><u> WireFrames: </u></h2>
-### LOGIN PAGE:
+<h2><u> WIREFRAMES: </u></h2>
+<h3> LOGIN PAGE: </h3>
 ![WireFrame of Login Page](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/blob/master/LabAssignment2/Documentation/LoginPage.png)
 
-
+<h3> REGISTER PAGE: </h3>
 ![](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/blob/master/LabAssignment2/Documentation/RegisterPage.png?raw=true)
 
-
+<h3> HOME PAGE: </h3>
 ![WireFrame of Home page](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/blob/master/LabAssignment2/Documentation/HomePage.png)
+
+<h2><u> WEB APPLICATION: </u></h2>
+
+<h3>Login:<h3> Created 2 buttons login and register. On clicking login, it navigates to home page
+based on the credentials and by cling register it redirects to the register page.
+![](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/blob/master/LabAssignment2/Documentation/Application1.png?raw=true)
