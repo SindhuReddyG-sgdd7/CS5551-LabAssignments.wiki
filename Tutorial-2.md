@@ -12,6 +12,8 @@
 
 <h2><u> WEB APPLICATION: </u></h2>
 
-<h3>Login:<h3> Created 2 buttons login and register. On clicking login, it navigates to home page
-based on the credentials and by cling register it redirects to the register page.
+<h3>Login:<h3> 
+<p>Created 2 buttons login and register. On clicking login, it navigates to home page
+based on the credentials and by cling register it redirects to the register page.</p>
+
 ![](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/blob/master/LabAssignment2/Documentation/Application1.png?raw=true)
