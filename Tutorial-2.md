@@ -5,4 +5,7 @@
 ![WireFrame of Login Page](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/blob/master/LabAssignment2/Documentation/LoginPage.png)
 
 
+![](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/blob/master/LabAssignment2/Documentation/RegisterPage.png?raw=true)
+
+
 ![WireFrame of Home page](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/blob/master/LabAssignment2/Documentation/HomePage.png)
