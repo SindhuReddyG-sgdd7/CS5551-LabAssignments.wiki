@@ -1,13 +1,13 @@
 <h1> LAB ASSIGNMENT 3 </h1>
 
-<h2><u>(1) LOGIN APPLICATION using OAuth 2.0 Service from Google and Facebbok </u></h2>
+<h2><u>LOGIN APPLICATION</u> using OAuth 2.0 Service from Google and Facebook </h2>
 
 Created an application which can be logged in using any of two social networking sites Google, Facebook. 
 Below are the screen shots of Login pages using Google and Facebook.
 
 
 
-<h2><u>(2) MASHUP APPLICATION </u></h2>
+<h2><u>MASHUP APPLICATION </u></h2>
 
 Created a mashup application using Google Knowledge Graph Search API and foursquare API which can be viewed as below image.
 
