@@ -14,5 +14,5 @@ Facebook Login ID screen shot :
 
 2.
 
-![](https://drive.google.com/file/d/0B2waxKuPZVn6eTlOLXE2VkVjZEk/view?usp=sharing)
+![](https://lh4.googleusercontent.com/jT_4dTcu2nx2TQWhook4SBvbHeIbOy-ZArGzeQc2mRobIgP7nieetBM9hM1BKUuxC0TtmUQyqEHbxLI=w1366-h623-rw)
 
