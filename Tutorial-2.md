@@ -25,3 +25,5 @@ based on the credentials and by cling register it redirects to the register page
 obtained.</p>
 
 ![](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/blob/master/LabAssignment2/Documentation/Application3.png?raw=true)
+
+<p>Code quality is tested using JLint and user details are stored in local storage.</p>
