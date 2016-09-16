@@ -1,4 +1,4 @@
-**# LAB ASSIGNMENT 2**
+<h1>**# LAB ASSIGNMENT 2**</h1>
 
 ### LOGIN PAGE:
 ![WireFrame of Login Page](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/blob/master/LabAssignment2/Documentation/LoginPage.png)
