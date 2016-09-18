@@ -5,6 +5,9 @@
 Created an application which can be logged in using any of two social networking sites Google, Facebook. 
 Below are the screen shots of Login pages using Google and Facebook.
 
+![](https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment3/Documentation/Images/GoogleLogin.PNG)
+
+![](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/blob/master/LabAssignment3/Documentation/Images/FacebookLogin.PNG?raw=true)
 
 
 <h2><u>MASHUP APPLICATION </u></h2>
