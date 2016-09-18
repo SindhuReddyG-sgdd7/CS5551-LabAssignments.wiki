@@ -42,7 +42,7 @@ QUESTION:</h2>
 Create GitHub Account. Create a repository in remote Github. Clone it to local
 machine.
 <h2>DESCRIPTION:</h2> Created a repository in the existing Github account which can
-be accessible through the below URL and also cloned it into the local machine.
-[https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments)
+be accessible through the below URL and also cloned it into the local machine.<br/>
+[https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments](https://github.com/SindhuReddyG-sgdd7/CS5551-LabAssignments)<br/>
 Also created Source and Documentation folders in local and pushed them into the
 remote Github.
