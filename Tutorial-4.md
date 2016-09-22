@@ -6,6 +6,7 @@ Also the app has login page, on successful login the application redirects to th
 
 ![](https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment4/Documentation/Images/Image1.jpeg)
 
+<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment4/Documentation/Images/Image1.jpeg" width="25">
 
 Login will be successful only for particular Username and password, else it will display an error message.
 
