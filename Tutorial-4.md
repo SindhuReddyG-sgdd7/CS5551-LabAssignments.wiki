@@ -6,11 +6,23 @@ Also the app has login page, on successful login the application redirects to th
 
 ![](https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment4/Documentation/Images/Image1.jpeg)
 
+
+Login will be successful only for particular Username and password, else it will display an error message.
+
 ![](https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment4/Documentation/Images/Image2.jpeg)
+
+
+On successful login, the app is redirected to the below image where speech to text conversion happens.
 
 ![](https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment4/Documentation/Images/Image3.jpeg)
 
+
+On tapping the mike icon, the below screen is displayed, where the user has to speak.
+
 ![](https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment4/Documentation/Images/Image4.jpeg)
+
+
+After completing the speaking of the user, the below screen is displayed where the speech is converted to text and displayed correctly. 
 
 ![](https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment4/Documentation/Images/Image5.jpeg)
 
