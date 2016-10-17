@@ -17,11 +17,16 @@ Yslow is used for performance testing of an application. It can be used by addin
 
 <img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment7/Documentation/Images/YSlow1.PNG" width="450"/>
 
-
 <img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment7/Documentation/Images/YSlow2.PNG" width="450"/>
+
+The below image gives the analysis on grading. 
 
 <img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment7/Documentation/Images/YSlow3.PNG" width="450"/>
 
+The below image gives the information of number of components involved in the application. It can be observed that 23 various components are present. 
+
 <img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment7/Documentation/Images/YSlow4.PNG" width="450"/>
+
+Statistics are then shown using pie-charts for all the http requests made.
 
 <img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment7/Documentation/Images/YSlow5.PNG" width="450"/>
