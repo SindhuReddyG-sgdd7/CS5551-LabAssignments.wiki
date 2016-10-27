@@ -29,7 +29,7 @@ Above image gives the default values and below image gives the user defined valu
 
 <img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment8/Documentation/Web4.PNG" width="450"/>
 
-JUNIT Test Cases:
+<h3>JUNIT Test Cases:</h3>
 
 Dollar to Euro - Success
 
