@@ -12,18 +12,18 @@ Now, by calling this private API, we can reduce complexity and increase efficien
 
 Below image shows the JSON data which has fields - venues and recipe obtained from two Rest services respectively.
 
-<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image1.PNG" width="900" height="200"/>
+<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image1.PNG" width="900" height="400"/>
 
 The JSON data collected is formated and clearly visualized as follows:
 
 <img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image2.PNG" width="900" />
 
-<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image3.PNG" width="900" />
+<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image3.PNG" width="900" height="500"/>
 
-<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image4.PNG" width="900" />
+<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image4.PNG" width="900" height="400"/>
 
-<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image5.PNG" width="900" />
+<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image5.PNG" width="900" height="400"/>
 
-<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image6.PNG" width="900" />
+<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image6.PNG" width="900" height="400"/>
 
-<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image7.PNG" width="900" />
+<img src="https://raw.githubusercontent.com/SindhuReddyG-sgdd7/CS5551-LabAssignments/master/LabAssignment9/Documentation/Image7.PNG" width="900" height="400"/>
